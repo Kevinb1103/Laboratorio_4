@@ -38,10 +38,10 @@ public class Experimentacion {
     public static void main(String[] args) {
 
         experimento1();
-        experimento2();
+        //experimento2();
         experimento3();
 
-        experimento4();
+        //experimento4();
     }
 
 
@@ -184,13 +184,13 @@ public class Experimentacion {
 
     public static void experimento3() {
         System.out.println("\n---  EXPERIMENTO 3: Análisis de Búsqueda (Hash vs. BST) ---");
-        // Valores de N a medir (10k, 100k, 500k, 1M)
-        int[] N_valores = {10000, 100000, 500000, 1000000};
+        // Valores de N a medir (10k, 50k, 100k, 500k, 1M)
+        int[] N_valores = {10000, 50000, 100000, 500000, 1000000};
 
         System.out.println("N\tT_Bus_Hash(ms)\tT_Bus_BST_Prom(ms)\tT_Bus_BST_Peor(ms)");
 
         Random random = new Random(SEED_SIMULACION);
-        int K_BUSQUEDAS = 10000; // Número de búsquedas a realizar en cada N
+        int K_BUSQUEDAS = 1000; // Número de búsquedas a realizar en cada N
 
         for (int N : N_valores) {
 
@@ -275,7 +275,7 @@ public class Experimentacion {
 
     }
 
-    /** Ejecuta la simulación para un escenario dado. */
+    // Ejecuta la simulación para un escenario dado//
     private static void simularEscenario(int llegadaFrecuencia, int atencionFrecuencia, int numEscenario) {
         System.out.println("\n--- SIMULACIÓN: Escenario " + numEscenario + " (Llegada: 1 cada " + llegadaFrecuencia + " min) ---");
 
